@@ -1,0 +1,7 @@
+# Article IV — Reapportionment
+
+## Section 8 — STAGGERED TERMS FOR THE SENATE
+
+Section 8. The reapportionment commission shall, as part of the reapportionment plan, assign two-year terms for twelve senate seats for the election immediately following the adoption of the reapportionment plan. The remaining seats shall be assigned four-year terms. Insofar as practicable, the commission shall assign the two-year terms to senate seats so that the resident population of each senate district shall have no more than two regular senate elections for a particular senate seat within the six-year period beginning in the even-numbered year prior to the reapportionment year; provided that in the event of a multi-member senate district, the senators elected with the highest number of votes in that district in the election immediately following the adoption of the reapportionment plan shall fill the senate seats in that district which were assigned the four-year terms by the commission. [Add Const Con 1978 and election Nov 7, 1978; am HB 572 (1987) and election Nov 8, 1988; am SB 2234 (1992) and election Nov 3, 1992; am HB 1 (2000 2d) and election Nov 7, 2000]
+
+Revision Note: Renumbered from section 7 under the authority of Resolution No. 29 of the 1978 Constitutional Convention.
